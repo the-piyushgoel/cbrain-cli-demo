@@ -1,0 +1,10 @@
+{
+  "files": [
+    { "id": "1", "name": "brain_scan_01.nii" },
+    { "id": "2", "name": "brain_scan_02.nii" }
+  ],
+  "jobs": [
+    { "id": "job1", "status": "RUNNING" },
+    { "id": "job2", "status": "COMPLETED" }
+  ]
+}
